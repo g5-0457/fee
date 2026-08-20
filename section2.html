@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0
+        <title> DOM Mini-Project</title>
+        <link rel="stylesheet" href="style.css" />
+        <style>
+            dark theme {
+                background-color: #121212;
+                color: #ffffff;
+            }
+            input:{
+                color:silver;
+                background-color: #333;
+            }
+            .completed {
+                text-decoration: line-through;
+                color: #888;
+            }
+            ul{
+                list-style-type: none;
+                padding: 0;
+            }
+            li{
+                margin: 8px 0;
+                display: flex;
+                align-items: center;
+            }
+            <header>
+                <button id="theme-btm">Toggle Dark Mode</button>
+                </header>
+                <main>
+                    <h2>My Tasks</h2>
+                    <br />
+                    <input type="text" id="task-input" placeholder="Add a new task..." />
+                    <button id="add-task-btn">Add Task</button>
+                    <ul id="task-list"></ul>
+                    <li id="task-list">
+                        <span>Sample Task</span>
+                        <button class="del-btn">Deleted</button>
+                        </li>
+                        </ul>
+                        </main>
+                        <footer>Footer</footer>
+                        <script>
+                            const themeBtn = document.querySelector("#theme-btn");
+                            const taskInput = document.querySelector("#task-input");
+                            const addbtn = document.querySelector("#add-btn");
+                            const taskList = document.querySelector("#task-list");
+                            themeBtn.addEventListener("click", () => {
+                                document.body.classList.toggle("dark-theme");
+                            });
+                            addbtn.addEventListener("click", () => {
+                                const taskText = taskInput.value.trim();
+                                if (taskText !== "") {
+                                    const li = document.createElement("li");
+                                    const span = document.createElement("span");
+                                    span.textContent = taskText;
+                                    li.appendChild(span);
+                                    const delBtn = document.createElement("button");
+                                    delBtn.textContent = "Delete";
+                                    delBtn.classList.add("del-btn");
+                                    li.appendChild(delBtn);
+                                    taskList.appendChild(li);
+                                    taskInput.value = "";
+                                }
+                            });
+
+
+        </style>
+        
+
+    </head>
+    <body>

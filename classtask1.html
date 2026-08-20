@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Four Boxes at Center</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #333;
+        }
+
+        section.container {
+            width: 80%;
+            height: 500px;
+            border: 2px solid white;
+            margin: 40px auto;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+        }
+
+        section.box {
+            width: 180px;
+            height: 100px;
+            background-color: #134ba7;
+            border-radius: 15px;
+        }
+
+        section.middle {
+            display: flex;
+            gap: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="container">
+
+        <!-- Top box -->
+        <section class="box"></section>
+
+        <!-- Middle two boxes -->
+        <section class="middle">
+            <section class="box"></section>
+            <section class="box"></section>
+        </section>
+
+        <!-- Bottom box -->
+        <section class="box"></section>
+
+    </section>
+
+</body>
+</html>

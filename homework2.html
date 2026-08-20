@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      min-height: 100dvh;
+      background-image: url(https://i.pinimg.com/1200x/10/c8/bc/10c8bc0ed6bc6354dffa58823be1b0be.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+    .p{
+      padding:0.5rem;
+    }
+
+    section{
+      width:100%;
+    }
+    .box{
+      width:100%;
+      height:7rem;
+      border:1px solid white;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .card{
+      box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgb(255,255,0.5);
+      background-color: aliceblue;
+      backdrop-filter: white;
+      max-width: 500px;
+    }
+    .fc1{
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .fc2{
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+    @media screen and(min-width:767px){
+      #s1,
+      #s2{
+        width: 80%;
+      }
+    }
+    @media screen and(min-width:1024px){
+      #s1,
+      #s2{
+        width:70%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="p fc1">
+    <section class="fc2" id="s1">
+      <div  class="p box card">box1</div>
+    </section>
+    <section class="fc2" id="s2">
+      <div class="p box card">box2</div>
+      <div class="p box card">box3</div>
+      <div class="p box card">box4</div>
+    </section>
+  </section>
+  
+</body>
+</html>

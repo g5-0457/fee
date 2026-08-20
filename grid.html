@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Grid</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 16px;
+            background-color: sandybrown;
+            color: red;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        section {
+            padding: 10px;
+        }
+
+        .box {
+            background-color: darkred;
+            color: white;
+            padding: 1rem;
+        }
+
+        /* Header */
+        .header {
+            height: 10vh;
+        }
+
+        /* Grid container */
+        .gc {
+            min-height: 80vh;
+
+            display: grid;
+            gap: 0.5rem;
+
+            grid-template-columns: 150px 250px;
+            grid-template-rows: repeat(3, 150px);
+
+            place-content: center;
+
+            background-color: white;
+        }
+
+        /* Tablet screen */
+        @media (min-width: 767px) {
+            .gc {
+                grid-template-columns: repeat(3, 200px);
+                grid-template-rows: repeat(2, 200px);
+            }
+        }
+
+        /* Desktop screen */
+        @media (min-width: 1024px) {
+            .gc {
+                grid-template-columns: repeat(4, 200px);
+                grid-template-rows: repeat(2, 200px);
+            }
+
+            #m1 {
+                grid-column-start: 1;
+                grid-column-end: 3;
+
+                grid-row-start: 1;
+                grid-row-end: 2;
+            }
+
+            #m2 {
+                grid-column-start: 3;
+                grid-column-end: 4;
+
+                grid-row-start: 1;
+                grid-row-end: 2;
+            }
+
+            #m3 {
+                grid-column-start: 2;
+                grid-column-end: 4;
+                grid-row-start: auto;
+                grid-row-end: span;
+            }
+        }
+
+        /* Footer */
+        .footer {
+            min-height: 10vh;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="box header">
+        <span style="font-size: 2.5rem; margin-right: 1rem;">
+            &#9883;
+        </span>
+
+        CSS Grid
+    </header>
+
+    <section class="box gc">
+
+        <main class="box" id="m1">Content 1</main>
+        <main class="box" id="m2">Content 2</main>
+        <main class="box" id="m3">Content 3</main>
+        <main class="box" id="m4">Content 4</main>
+        <main class="box" id="m5">Content 5</main>
+        <main class="box" id="m6">Content 6</main>
+
+    </section>
+
+    <footer class="box footer">
+        <span style="font-size: 1.5rem; margin-right: 1rem;">
+            Footer
+        </span>
+    </footer>
+
+</body>
+
+</html>

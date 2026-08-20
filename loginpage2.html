@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="Author" content="mayank">
+  <meta name="Description" content="Create login page">
+  <title>Login</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: rgb(35, 35, 48);
+      font-family: 'Roboto', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 45px;
+    }
+
+    section {
+      width: 100%;
+      max-width: 400px;
+      background-color: rgb(219, 234, 231);
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 1.2rem;
+      box-shadow: 2px 2px 50px rgba(239, 223, 223, 0.3);
+    }
+
+    input {
+      height: 40px;
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 1rem;
+      outline: none;
+      border-radius: 5px;
+      background-color: rgba(246, 245, 247, 0.73);
+      border: 2px solid rgb(23, 23, 23);
+    }
+
+    button {
+      height: 40px;
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 1rem;
+      outline: none;
+      border-radius: 5px;
+      background-color: rgb(169, 79, 90);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+  background-color: rgb(82, 193, 218);
+}
+  </style>
+</head>
+
+<body>
+  <section>
+    <main>
+      <form action="#" method="get">
+        <h2 style="text-align:center; font-family: Bradley Hand, cursive;">Login</h2>
+        <br>
+
+        <label style="font-family: Brush Script MT, cursive;" for="email">Email:</label><br>
+        <input type="text" id="email" name="email" placeholder="Enter Your Email" required>
+
+        <br>
+
+        <label style="font-family: Brush Script MT, cursive;" for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Password" required>
+
+        <br>
+
+        <button type="submit">SUBMIT </button>
+      </form>
+    </main>
+  </section>
+</body>
+</html>

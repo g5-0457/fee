@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Three Intersecting Circles</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #613535;
+    }
+
+    .rings {
+      position: relative;
+      width: 320px;
+      height: 220px;
+    }
+
+    .ring {
+      position: absolute;
+      width: 160px;
+      height: 160px;
+      border: 16px solid;
+      border-radius: 50%;
+      box-sizing: border-box;
+      background: transparent;
+    }
+
+    .ring1 {
+      top: 0;
+      left: 0;
+      border-color: #e53935;
+    }
+
+    .ring2 {
+      top: 0;
+      left: 120px;
+      border-color: #43a047;
+    }
+
+    .ring3 {
+      top: 70px;
+      left: 60px;
+      border-color: #1e88e5;
+    }
+  </style>
+</head>
+<body>
+  <div class="rings">
+    <div class="ring ring1"></div>
+    <div class="ring ring2"></div>
+    <div class="ring ring3"></div>
+  </div>
+</body>
+</html>

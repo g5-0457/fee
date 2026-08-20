@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid Layout</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:black;
+    color: white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:1100px;
+    border:2px solid #999;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:80px 210px 90px;
+}
+
+/* Common Style */
+.box{
+    border:1px solid #999;
+    position:relative;
+    padding:12px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* Middle Sections */
+.middle{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Blue Square */
+.square{
+    width:160px;
+    height:110px;
+    background:#18b9ff;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    box-shadow:0 0 8px rgba(0,0,0,0.2);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="box">Logo</div>
+    <div class="box">Links</div>
+
+    <div class="box middle">
+        <div class="square">
+            Small<br>Square Box
+        </div>
+    </div>
+
+    <div class="box middle">
+        <div class="square">
+            Small<br>Square Box
+        </div>
+    </div>
+
+    <div class="box">Footer1</div>
+    <div class="box">Footer2</div>
+
+</div>
+
+</body>
+</html>

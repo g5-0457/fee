@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Header Footer</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Courgette;
+}
+
+body{
+    background:darkred;
+    color:white;
+}
+
+header{
+    height:10vh;
+    background:darkred;
+    display:flex;
+    align-items:center;
+    padding-left:20px;
+    font-size:25px;
+}
+
+main{
+    height:80vh;
+    display:flex;           /* Horizontal layout */
+}
+
+.box{
+    flex:1;                 /* Equal width */
+    /* border:2px solid black; */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:25px;
+    color:black;
+}
+
+.box1{
+    background:#f8d7da;
+}
+
+.box2{
+    background:white;
+}
+
+.box3{
+    background:#f8d7da;
+}
+
+footer{
+    height:10vh;
+    background:darkred;
+    display:flex;
+    align-items:center;
+    padding-left:20px;
+    font-size:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <span style="font-size:2rem;">&#9812;</span>&nbsp; Header / Navbar
+</header>
+
+<main>
+    <div class="box box1">Left</div>
+    <div class="box box2">Main Content</div>
+    <div class="box box3">Right</div>
+</main>
+
+<footer>
+    <span style="font-size:1.5rem;">&#9776;</span>&nbsp; Footer
+</footer>
+
+</body>
+</html>
