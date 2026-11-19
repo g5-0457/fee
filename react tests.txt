@@ -1,0 +1,63 @@
+Q.1> arrange them in order from most priority to less
+{JS, props, UI, web application, forms, router, component, onSubmit, multipages, react, Zustand, UX, map, filter, onClick,
+ state, buttons, links, validations, CSS, function, global state, nested routes} 
+
+solution -->
+JS
+Functions
+React
+Components
+Props
+State
+UI
+CSS
+Buttons
+Links
+onClick
+Forms
+onSubmit
+validations
+Map
+Filter
+web application
+UX
+Router
+Multipages
+Nested routes
+Global State
+Zustand
+
+
+TEST: 1 most important topics:
+max 50 words
+summary max 10 words
+
+sol --> Most Important Topics (React):
+	Components, JSX, Props, State, Hooks, Event Handling, Conditional Rendering, Lists & Keys, React Router, Context API, Lifecycle, 	API Integration, Virtual DOM, and Redux.
+	Summary (10 words):
+	React builds fast, reusable, interactive user interfaces using components.
+
+
+TEST: 2 most important topics:
+Min 25 Max 50 words
+Summary/ Caption/ Key-words min 2 max 5 words
+
+sol --> topic 1(components and props)
+Summary: Components are independent, reusable building blocks that structure React applications. They accept inputs called props and 	return React elements describing what should appear on the screen.
+Caption: Building modular user interfaces cleanly.
+Keywords: Reusable UI building blocks, Props.
+
+topic 2(state and hooks)
+Summary: State manages dynamic data that changes over time within a component, while hooks like useState and useEffect let functional 	components handle state and side effects.
+Caption: Managing dynamic data and lifecycle.
+Keywords: Dynamic state, useState, useEffect hooks.
+
+TEST: 3 2 most imp topics:
+min 25 max 50 words
+Summary/Caption/Key-words min 2 max 5 words
+
+sol --> topic 1(React Router)
+Summary: Used for navigation between diff paged in a react application without reloading the entire webpage.
+	topic 2(Context API)
+Summary: Helps manage and share data between multiple components without passing props through every components.
+Summary/Caption/Keywords: Routing & State management
