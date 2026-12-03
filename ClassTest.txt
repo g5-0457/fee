@@ -1,0 +1,58 @@
+Q.1 >> Describe any three Apps u have created in class(what is app and what i learned there)
+min 25 words(no  long sentence ) 
+answers should include why(utiliation)
+
+Q.2 >> Routing
+Global State Management
+Notification
+Pagination
+API
+Supabase
+Authentication System
+
+SOLUTION --> APP.1(Movie App)
+This is a simple movie app built with React.
+It gets live movie posters from the TMDB API.
+We can search movies by name and scroll down to load more automatically.   
+
+What I Learned:
+API calls , Axious API , Pagination , React Hooks , Responsive grid.
+
+APP.2(Notes App)
+This is a secure personal notes app built with React and Supabase.
+Users can create an account, log in, and save private notes.
+Only the logged-in user can view, edit, or delete their own notes.   
+
+What I Learned
+User accounts , Protected pages , Full CRUD , Database security , Page routing , State management.
+
+APP.3(Crousel App)
+This is a World Tour image gallery app built with React.
+It displays travel photos in an automatic slideshow.
+Users can click arrows, use dots, or let the pictures slide on their own.   
+
+What I Learned
+Third-party libraries , Reusable components , Slider features , Image styling , Custom CSS.
+
+SOLUTION Q.2--> 1. Routing
+Routing connects URLs to specific pages using React Router.
+I used it to navigate between login, signup, and dashboard screens smoothly without reloading the browser.
+
+2. Notification
+Notifications show instant pop-up alerts using React Toastify.
+I used them to confirm successful logins, signups, and logouts, and to warn users about errors.
+
+3. Pagination
+Pagination splits large movie data into smaller pages.
+I used it with infinite scroll to load new movies smoothly without slowing down the browser.
+
+4. API
+An API allows React apps to fetch and send live data from external servers.
+I used Axios to load dynamic movie posters from the TMDB database.
+
+5. Supabase
+Supabase is an open-source backend platform with a SQL database.
+I used it to handle user authentication and securely store private notes.
+
+6. Authentication System
+An authentication system verifies user identities and controls access to protected pages using logins and sessions.
